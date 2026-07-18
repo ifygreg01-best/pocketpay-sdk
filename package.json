@@ -25,24 +25,27 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Stellar-PocketPay/stellar-pocketpay-sdk.git"
+    "url": "git+https://github.com/Axionvera/pocketpay-sdk.git"
   },
   "keywords": [
     "stellar",
     "xlm",
     "soroban",
+    "blockchain",
     "sdk",
     "wallet",
     "payments",
     "testnet",
-    "pocketpay"
+    "pocketpay",
+    "react-native",
+    "typescript"
   ],
-  "author": "Stellar PocketPay",
+  "author": "Axionvera",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Stellar-PocketPay/stellar-pocketpay-sdk/issues"
+    "url": "https://github.com/Axionvera/pocketpay-sdk/issues"
   },
-  "homepage": "https://github.com/Stellar-PocketPay/stellar-pocketpay-sdk#readme",
+  "homepage": "https://github.com/Axionvera/pocketpay-sdk#readme",
   "dependencies": {
     "@stellar/stellar-sdk": "^13.1.0",
     "dotenv": "^16.5.0"
